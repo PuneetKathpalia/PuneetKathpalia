@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://pk-portfolio-six.vercel.app">
+  <a href="http://pk-journey.vercel.app">
     <img src="https://img.shields.io/badge/🌐_View_Portfolio-000000?style=for-the-badge" />
   </a>
   <a href="https://linkedin.com/in/puneetkathpalia">
